@@ -1,0 +1,15 @@
+{
+  "label": "Monster Core 2",
+  "entries": {
+    "Slime Mold": {
+      "name": "Слизевик",
+      "items": [
+        {
+          "id": "kkVojFishI8AxnVn",
+          "name": "Слизевая гниль",
+          "description": "<p><strong>Спасбросок:</strong> @Check[fortitude|dc:18]</p><hr /><p><strong>Возникновение:</strong> [[/gmr 1d4 #дни]]{1d4 дня}</p><p><strong>Стадия 1:</strong> @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Ослаблен 1} и @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Тошнота 1} (1 день)</p><p><strong>Стадия 2:</strong> как стадия 1 (1 день)</p><p><strong>Стадия 3:</strong> @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Истощён 1}, @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Ослаблен 2} и @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Тошнота 2} (1 день)</p><p><strong>Стадия 4:</strong> как стадия 3 (1 день)</p><p><strong>Стадия 5:</strong> @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Истощён 2}, @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Без сознания} без возможности делать проверки Восприятия, чтобы проснуться (1 день)</p><p><strong>Стадия 6:</strong> смерть и тело распадается, выпуская нового слизевика.</p>"
+        }
+      ]
+    }
+  }
+}

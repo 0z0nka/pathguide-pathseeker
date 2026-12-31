@@ -1,0 +1,733 @@
+{
+  "version": 1,
+  "geometryMm": {
+    "cellMm": 25,
+    "corner": {
+      "outerSize": 30,
+      "markerSize": 18,
+      "gridSize": 6,
+      "aimerOffsetNorm": 0.25,
+      "aimerStrokeMm": 1.6,
+      "aimerLengthMm": 9,
+      "aimerColor": "#1e8a4c"
+    },
+    "token": {
+      "diameter": 24,
+      "outerWhiteR": 12,
+      "outerBlackR": [
+        10.3,
+        11.2
+      ],
+      "codeBandR": [
+        7.4,
+        10.3
+      ],
+      "innerWhiteR": [
+        6.7,
+        7.4
+      ],
+      "artworkR": 6.7,
+      "segments": 16
+    },
+    "sizeRing": {
+      "holeDiameter": 25.4,
+      "outerDiameters": { "2": 48, "3": 73, "4": 98 },
+      "innerWhiteR": [12.7, 14.2],
+      "innerBlackR": [14.2, 15.4],
+      "codeBandR": [15.4, 19.8],
+      "outerBlackR": [19.8, 21.0],
+      "outerWhiteR": [21.0, 23.0],
+      "segments": 16
+    },
+    "heroPad": {
+      "size": 24.5,
+      "cornerRadius": 2.5,
+      "baseCircleDiameter": 25
+    }
+  },
+  "corners": [
+    {
+      "id": 0,
+      "key": "TL",
+      "label": "ВЛ",
+      "title": "Верх-Лево",
+      "bits": 509,
+      "aimerLocal": [
+        -0.25,
+        -0.25
+      ]
+    },
+    {
+      "id": 1,
+      "key": "TR",
+      "label": "ВП",
+      "title": "Верх-Право",
+      "bits": 3739,
+      "aimerLocal": [
+        1.25,
+        -0.25
+      ]
+    },
+    {
+      "id": 2,
+      "key": "BR",
+      "label": "НП",
+      "title": "Низ-Право",
+      "bits": 6958,
+      "aimerLocal": [
+        1.25,
+        1.25
+      ]
+    },
+    {
+      "id": 3,
+      "key": "BL",
+      "label": "НЛ",
+      "title": "Низ-Лево",
+      "bits": 23237,
+      "aimerLocal": [
+        -0.25,
+        1.25
+      ]
+    }
+  ],
+  "sizeMarkers": [
+    {
+      "size": 2,
+      "label": "2×2",
+      "title": "Большое",
+      "bits": 1391,
+      "outerDiameterMm": 48
+    },
+    {
+      "size": 3,
+      "label": "3×3",
+      "title": "Огромное",
+      "bits": 2491,
+      "outerDiameterMm": 73
+    },
+    {
+      "size": 4,
+      "label": "4×4",
+      "title": "Исполинское",
+      "bits": 3701,
+      "outerDiameterMm": 98
+    }
+  ],
+  "tokens": [
+    {
+      "id": 0,
+      "bits": 8508,
+      "group": "skull",
+      "icon": "skull",
+      "number": 1,
+      "label": "Череп 1",
+      "short": "1",
+      "accent": "#9e2626",
+      "sheet": true
+    },
+    {
+      "id": 1,
+      "bits": 33849,
+      "group": "skull",
+      "icon": "skull",
+      "number": 2,
+      "label": "Череп 2",
+      "short": "2",
+      "accent": "#9e2626",
+      "sheet": true
+    },
+    {
+      "id": 2,
+      "bits": 8796,
+      "group": "skull",
+      "icon": "skull",
+      "number": 3,
+      "label": "Череп 3",
+      "short": "3",
+      "accent": "#9e2626",
+      "sheet": true
+    },
+    {
+      "id": 3,
+      "bits": 2233,
+      "group": "skull",
+      "icon": "skull",
+      "number": 4,
+      "label": "Череп 4",
+      "short": "4",
+      "accent": "#9e2626",
+      "sheet": true
+    },
+    {
+      "id": 4,
+      "bits": 2333,
+      "group": "skull",
+      "icon": "skull",
+      "number": 5,
+      "label": "Череп 5",
+      "short": "5",
+      "accent": "#9e2626",
+      "sheet": true
+    },
+    {
+      "id": 5,
+      "bits": 9372,
+      "group": "skull",
+      "icon": "skull",
+      "number": 6,
+      "label": "Череп 6",
+      "short": "6",
+      "accent": "#9e2626",
+      "sheet": true
+    },
+    {
+      "id": 6,
+      "bits": 24891,
+      "group": "skull",
+      "icon": "skull",
+      "number": 7,
+      "label": "Череп 7",
+      "short": "7",
+      "accent": "#9e2626",
+      "sheet": true
+    },
+    {
+      "id": 7,
+      "bits": 2685,
+      "group": "ghoul",
+      "icon": "ghoul",
+      "number": 1,
+      "label": "Гуль 1",
+      "short": "1",
+      "accent": "#6b2956",
+      "sheet": true
+    },
+    {
+      "id": 8,
+      "bits": 10940,
+      "group": "ghoul",
+      "icon": "ghoul",
+      "number": 2,
+      "label": "Гуль 2",
+      "short": "2",
+      "accent": "#6b2956",
+      "sheet": true
+    },
+    {
+      "id": 9,
+      "bits": 2875,
+      "group": "ghoul",
+      "icon": "ghoul",
+      "number": 3,
+      "label": "Гуль 3",
+      "short": "3",
+      "accent": "#6b2956",
+      "sheet": true
+    },
+    {
+      "id": 10,
+      "bits": 11612,
+      "group": "ghoul",
+      "icon": "ghoul",
+      "number": 4,
+      "label": "Гуль 4",
+      "short": "4",
+      "accent": "#6b2956",
+      "sheet": true
+    },
+    {
+      "id": 11,
+      "bits": 18524,
+      "group": "ghoul",
+      "icon": "ghoul",
+      "number": 5,
+      "label": "Гуль 5",
+      "short": "5",
+      "accent": "#6b2956",
+      "sheet": true
+    },
+    {
+      "id": 12,
+      "bits": 20667,
+      "group": "ghoul",
+      "icon": "ghoul",
+      "number": 6,
+      "label": "Гуль 6",
+      "short": "6",
+      "accent": "#6b2956",
+      "sheet": true
+    },
+    {
+      "id": 13,
+      "bits": 3293,
+      "group": "ghoul",
+      "icon": "ghoul",
+      "number": 7,
+      "label": "Гуль 7",
+      "short": "7",
+      "accent": "#6b2956",
+      "sheet": true
+    },
+    {
+      "id": 14,
+      "bits": 13212,
+      "group": "crown",
+      "icon": "crown",
+      "number": 1,
+      "label": "Корона босса",
+      "short": "★",
+      "accent": "#b8861e",
+      "sheet": true
+    },
+    {
+      "id": 15,
+      "bits": 17245,
+      "group": "class",
+      "icon": "fighter",
+      "number": null,
+      "label": "Воин",
+      "short": "ВОИ",
+      "accent": "#185c39",
+      "sheet": true
+    },
+    {
+      "id": 16,
+      "bits": 13884,
+      "group": "class",
+      "icon": "barbarian",
+      "number": null,
+      "label": "Варвар",
+      "short": "ВАР",
+      "accent": "#185c39",
+      "sheet": true
+    },
+    {
+      "id": 17,
+      "bits": 14556,
+      "group": "class",
+      "icon": "champion",
+      "number": null,
+      "label": "Чемпион",
+      "short": "ЧМП",
+      "accent": "#185c39",
+      "sheet": true
+    },
+    {
+      "id": 18,
+      "bits": 11323,
+      "group": "class",
+      "icon": "monk",
+      "number": null,
+      "label": "Монах",
+      "short": "МОН",
+      "accent": "#185c39",
+      "sheet": true
+    },
+    {
+      "id": 19,
+      "bits": 25661,
+      "group": "class",
+      "icon": "rogue",
+      "number": null,
+      "label": "Плут",
+      "short": "ПЛТ",
+      "accent": "#185c39",
+      "sheet": true
+    },
+    {
+      "id": 20,
+      "bits": 15804,
+      "group": "class",
+      "icon": "ranger",
+      "number": null,
+      "label": "Рейнджер",
+      "short": "РЙН",
+      "accent": "#185c39",
+      "sheet": true
+    },
+    {
+      "id": 21,
+      "bits": 19518,
+      "group": "class",
+      "icon": "bard",
+      "number": null,
+      "label": "Бард",
+      "short": "БРД",
+      "accent": "#185c39",
+      "sheet": true
+    },
+    {
+      "id": 22,
+      "bits": 4409,
+      "group": "class",
+      "icon": "cleric",
+      "number": null,
+      "label": "Жрец",
+      "short": "ЖРЦ",
+      "accent": "#185c39",
+      "sheet": true
+    },
+    {
+      "id": 23,
+      "bits": 17692,
+      "group": "class",
+      "icon": "druid",
+      "number": null,
+      "label": "Друид",
+      "short": "ДРУ",
+      "accent": "#185c39",
+      "sheet": true
+    },
+    {
+      "id": 24,
+      "bits": 8761,
+      "group": "class",
+      "icon": "wizard",
+      "number": null,
+      "label": "Волшебник",
+      "short": "ВЛШ",
+      "accent": "#185c39",
+      "sheet": true
+    },
+    {
+      "id": 25,
+      "bits": 4797,
+      "group": "class",
+      "icon": "sorcerer",
+      "number": null,
+      "label": "Чародей",
+      "short": "ЧАР",
+      "accent": "#185c39",
+      "sheet": true
+    },
+    {
+      "id": 26,
+      "bits": 22685,
+      "group": "class",
+      "icon": "witch",
+      "number": null,
+      "label": "Ведьма",
+      "short": "ВДМ",
+      "accent": "#185c39",
+      "sheet": true
+    },
+    {
+      "id": 27,
+      "bits": 10174,
+      "group": "class",
+      "icon": "oracle",
+      "number": null,
+      "label": "Оракул",
+      "short": "ОРА",
+      "accent": "#185c39",
+      "sheet": true
+    },
+    {
+      "id": 28,
+      "bits": 21212,
+      "group": "class",
+      "icon": "magus",
+      "number": null,
+      "label": "Магус",
+      "short": "МАГ",
+      "accent": "#185c39",
+      "sheet": true
+    },
+    {
+      "id": 29,
+      "bits": 21308,
+      "group": "class",
+      "icon": "kineticist",
+      "number": null,
+      "label": "Кинетик",
+      "short": "КИН",
+      "accent": "#185c39",
+      "sheet": true
+    },
+    {
+      "id": 30,
+      "bits": 12637,
+      "group": "class",
+      "icon": "alchemist",
+      "number": null,
+      "label": "Алхимик",
+      "short": "АЛХ",
+      "accent": "#185c39",
+      "sheet": true
+    },
+    {
+      "id": 31,
+      "bits": 21597,
+      "group": "class",
+      "icon": "summoner",
+      "number": null,
+      "label": "Призыватель",
+      "short": "ПРЗ",
+      "accent": "#185c39",
+      "sheet": true
+    },
+    {
+      "id": 32,
+      "bits": 17979,
+      "group": "class",
+      "icon": "gunslinger",
+      "number": null,
+      "label": "Стрелок",
+      "short": "СТР",
+      "accent": "#185c39",
+      "sheet": true
+    },
+    {
+      "id": 33,
+      "bits": 50813,
+      "group": "class",
+      "icon": "swashbuckler",
+      "number": null,
+      "label": "Сорвиголова",
+      "short": "СРВ",
+      "accent": "#185c39",
+      "sheet": true
+    },
+    {
+      "id": 34,
+      "bits": 36541,
+      "group": "class",
+      "icon": "animal-companion",
+      "number": null,
+      "label": "Зверь-компаньон",
+      "short": "ЗВР",
+      "accent": "#185c39",
+      "sheet": true
+    },
+    {
+      "id": 35,
+      "bits": 18365,
+      "group": "class",
+      "icon": "animist",
+      "number": null,
+      "label": "Анимист",
+      "short": "АНМ",
+      "accent": "#185c39",
+      "sheet": false
+    },
+    {
+      "id": 36,
+      "bits": 31294,
+      "group": "class",
+      "icon": "exemplar",
+      "number": null,
+      "label": "Герой",
+      "short": "ГЕР",
+      "accent": "#185c39",
+      "sheet": false
+    },
+    {
+      "id": 37,
+      "bits": 19390,
+      "group": "class",
+      "icon": "guardian",
+      "number": null,
+      "label": "Защитник",
+      "short": "ЗЩТ",
+      "accent": "#185c39",
+      "sheet": false
+    },
+    {
+      "id": 38,
+      "bits": 39868,
+      "group": "class",
+      "icon": "inventor",
+      "number": null,
+      "label": "Изобретатель",
+      "short": "ИЗБ",
+      "accent": "#185c39",
+      "sheet": false
+    },
+    {
+      "id": 39,
+      "bits": 43321,
+      "group": "class",
+      "icon": "commander",
+      "number": null,
+      "label": "Командующий",
+      "short": "КМД",
+      "accent": "#185c39",
+      "sheet": false
+    },
+    {
+      "id": 40,
+      "bits": 21950,
+      "group": "class",
+      "icon": "necromancer",
+      "number": null,
+      "label": "Некромант",
+      "short": "НКР",
+      "accent": "#185c39",
+      "sheet": false
+    },
+    {
+      "id": 41,
+      "bits": 42365,
+      "group": "class",
+      "icon": "runesmith",
+      "number": null,
+      "label": "Рунотворец",
+      "short": "РУН",
+      "accent": "#185c39",
+      "sheet": false
+    },
+    {
+      "id": 42,
+      "bits": 28089,
+      "group": "class",
+      "icon": "investigator",
+      "number": null,
+      "label": "Сыщик",
+      "short": "СЫЩ",
+      "accent": "#185c39",
+      "sheet": false
+    },
+    {
+      "id": 43,
+      "bits": 13755,
+      "group": "class",
+      "icon": "thaumaturge",
+      "number": null,
+      "label": "Тауматург",
+      "short": "ТМТ",
+      "accent": "#185c39",
+      "sheet": false
+    },
+    {
+      "id": 44,
+      "bits": 46777,
+      "group": "class",
+      "icon": "psychic",
+      "number": null,
+      "label": "Экстрасенс",
+      "short": "ЭКС",
+      "accent": "#185c39",
+      "sheet": false
+    }
+  ],
+  "heroPads": [
+    {
+      "key": "blue",
+      "label": "Синий",
+      "short": "Г1",
+      "hex": "#1f7ae0"
+    },
+    {
+      "key": "orange",
+      "label": "Оранжевый",
+      "short": "Г2",
+      "hex": "#f2741b"
+    },
+    {
+      "key": "purple",
+      "label": "Фиолетовый",
+      "short": "Г3",
+      "hex": "#8b3fd8"
+    },
+    {
+      "key": "yellow",
+      "label": "Жёлтый",
+      "short": "Г4",
+      "hex": "#f0c419"
+    },
+    {
+      "key": "cyan",
+      "label": "Бирюзовый",
+      "short": "Г5",
+      "hex": "#0fb8a6"
+    }
+  ],
+  "extendedRingBits": [
+    365,
+    435,
+    619,
+    759,
+    1017,
+    1379,
+    1581,
+    1685,
+    5629,
+    5705,
+    6119,
+    6989,
+    9645,
+    13119,
+    191,
+    463,
+    501,
+    815,
+    859,
+    1135,
+    1243,
+    1311,
+    1447,
+    1653,
+    1707,
+    1843,
+    1869,
+    2475,
+    2717,
+    2739,
+    2789,
+    2915,
+    3403,
+    3477,
+    3571,
+    3667,
+    4039,
+    4407,
+    4459,
+    4507,
+    4701,
+    4859,
+    5005,
+    5207,
+    5293,
+    6501,
+    6863,
+    7641,
+    7789,
+    9421,
+    10135,
+    10187,
+    10213,
+    10717,
+    15701,
+    1417,
+    2153,
+    2385,
+    3071,
+    7663,
+    8055,
+    10111,
+    14077,
+    15215,
+    16055,
+    22011,
+    22207,
+    511,
+    1807,
+    1815,
+    1831,
+    1863,
+    1927,
+    2831,
+    2891,
+    3373,
+    3405,
+    3871,
+    4891,
+    4915,
+    4947,
+    5405,
+    5429,
+    5525,
+    5919
+  ]
+}

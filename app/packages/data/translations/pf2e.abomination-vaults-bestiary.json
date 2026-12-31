@@ -1,0 +1,14 @@
+{
+  "label": "Abomination Vaults Bestiary",
+  "entries": {
+    "Cratonys": {
+      "items": [
+        {
+          "id": "qtqSaGbHHzYr1Zvx",
+          "name": "Ржавые цепи",
+          "description": "<p>Когда Кратонис наносит урон существу своими цепями, в том числе продолжительный урон кровотечением от пронзания цепью, существо должно преуспеть в спасброске @Check[fortitude|dc:21|traits:disease,virulent]{Стойкости}, иначе будет подвержено тяжелой форме столбняка, называемой вельстраковым столбняком.</p><hr /><p>Иногда вельстраки умышленно заражают свои цепи опасными заболеваниями, такими как агрессивная форма столбняка. Столбняк может привести к ригидности, мышечным спазмам, достаточно сильным, чтобы сломать кости, и в конечном итоге к смерти.</p><p><strong>Спасбросок:</strong> @Check[fortitude|dc:21|traits:disease,virulent]</p><hr /><p><strong>Возникновение:</strong> [[/gmr 1d4 #Возникновение столбняка вельстрака]]{1d4 дня}</p><p><strong>Стадия 1:</strong> @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Неуклюжесть 1} (1 неделя)</p><p><strong>Стадия 2:</strong> @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Неуклюжесть 2} и не может говорить (1 день)</p><p><strong>Стадия 3:</strong> @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Парализован} (1 день)</p><p><strong>Стадия 4:</strong> смерть</p>"
+        }
+      ]
+    }
+  }
+}

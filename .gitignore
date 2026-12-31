@@ -1,0 +1,33 @@
+# Dependencies and build outputs
+node_modules/
+out/
+dist/
+.selftest/
+.selftest-*.log
+*.log
+
+# Generated rules databases and vendored PF2e engine bundle
+/app/data/
+/app/packages/core/vendor/
+/app/apps/pathseeker/public/assets/databases/
+/app/apps/pathseeker/public/fonts/
+/app/apps/pathseeker/public/pf2e/
+/app/apps/pathseeker/public/probe-feats.json
+
+# Packaging & release outputs
+/app/release/
+/app/apps/lodge/.pack-stage/
+
+# Android generated files & signing keys (NEVER commit keystores!)
+/app/apps/pathseeker/android/.gradle/
+/app/apps/pathseeker/android/build/
+/app/apps/pathseeker/android/app/build/
+/app/apps/pathseeker/android/local.properties
+/app/apps/pathseeker/android/app/src/main/assets/public/
+/app/apps/pathseeker/android/app/src/main/assets/capacitor.config.json
+/app/apps/pathseeker/android/app/src/main/assets/capacitor.plugins.json
+/app/apps/pathseeker/android/capacitor-cordova-android-plugins/
+*.keystore
+*.jks
+*.p12
+keystore.properties

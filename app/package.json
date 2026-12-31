@@ -1,0 +1,24 @@
+{
+  "name": "lodge-workspace",
+  "private": true,
+  "version": "0.6.1",
+  "description": "Ложа Путеводителя и Путеискатель: общий проект",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "lodge": "npm run dev -w @lodge/desktop",
+    "lodge:build": "npm run build -w @lodge/desktop",
+    "pathseeker:web": "npm run dev -w @lodge/mobile",
+    "pathseeker:build": "npm run build -w @lodge/mobile",
+    "check": "npm run check --workspaces --if-present"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "electron-builder": "^26.18.0",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.0"
+  }
+}

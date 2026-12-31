@@ -1,0 +1,19 @@
+{
+  "label": "Extinction Curse Bestiary",
+  "entries": {
+    "Xulgath Bomber": {
+      "items": [
+        {
+          "id": "2SeK0haJzlBzrLGe",
+          "name": "Концентрированная желчь ксулгата (инфузированная)",
+          "description": "<p>Состояние @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Тошнота} от концентрированной желчи ксулгата не проходит само по себе, пока цель не излечится от яда. Цель, излечившаяся от этого яда, получает иммунитет к тошноте от него на 1 минуту.</p><p><strong>Спасбросок:</strong> @Check[fortitude|dc:22]</p><hr /><p><strong>Макс. продолжительность:</strong> 6 раундов</p><p><strong>Стадия 1:</strong> @Damage[1d10[poison]] и @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Тошнота 1} (1 раунд)</p><p><strong>Стадия 2:</strong> @Damage[2d10[poison]] и @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Тошнота 2} (1 раунд)</p><p><strong>Стадия 3:</strong> @Damage[2d10[poison]] и @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Тошнота 3} (1 раунд)</p>"
+        },
+        {
+          "id": "u3ZNtTIdDIwBtNav",
+          "name": "Концентрированная желчь ксулгата",
+          "description": "<p>Состояние @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Тошнота} от концентрированной желчи ксулгата не проходит само по себе, пока цель не излечится от яда. Цель, излечившаяся от этого яда, получает иммунитет к тошноте от него на 1 минуту.</p><p><strong>Спасбросок:</strong> @Check[fortitude|dc:22]</p><hr /><p><strong>Макс. продолжительность:</strong> 6 раундов</p><p><strong>Стадия 1:</strong> @Damage[1d10[poison]] и @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Тошнота 1} (1 раунд)</p><p><strong>Стадия 2:</strong> @Damage[2d10[poison]] и @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Тошнота 2} (1 раунд)</p><p><strong>Стадия 3:</strong> @Damage[2d10[poison]] и @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Тошнота 3} (1 раунд)</p>"
+        }
+      ]
+    }
+  }
+}

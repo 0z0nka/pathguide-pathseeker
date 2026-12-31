@@ -1,0 +1,25 @@
+{
+  "name": "@lodge/ui",
+  "private": true,
+  "version": "0.6.1",
+  "description": "Общие экраны, элементы и тема оформления",
+  "type": "module",
+  "svelte": "./src/index.ts",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "svelte": "./src/index.ts",
+      "default": "./src/index.ts"
+    },
+    "./theme.css": "./src/theme.css"
+  },
+  "dependencies": {
+    "@lodge/core": "*",
+    "@lodge/data": "*"
+  },
+  "peerDependencies": {
+    "svelte": "^5.57.3"
+  }
+}

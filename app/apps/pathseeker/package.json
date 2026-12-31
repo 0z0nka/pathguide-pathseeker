@@ -1,0 +1,33 @@
+{
+  "name": "@lodge/mobile",
+  "private": true,
+  "version": "0.6.1",
+  "description": "Путеискатель: приложение игрока",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "sync": "cap sync android",
+    "check": "svelte-check --tsconfig ./tsconfig.json"
+  },
+  "dependencies": {
+    "@capacitor-community/sqlite": "^8.1.1",
+    "@capacitor/android": "^8.6.2",
+    "@capacitor/core": "^8.6.2",
+    "@capacitor/device": "^8.0.3",
+    "@capacitor/haptics": "^8.0.2",
+    "@lodge/core": "*",
+    "@lodge/data": "*",
+    "@lodge/pdf": "*",
+    "@lodge/sync": "*",
+    "@lodge/ui": "*",
+    "jsqr": "^1.4.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.6.2",
+    "@sveltejs/vite-plugin-svelte": "^7.3.1",
+    "svelte": "^5.57.3",
+    "svelte-check": "^4.7.8",
+    "vite": "^8.3.8"
+  }
+}

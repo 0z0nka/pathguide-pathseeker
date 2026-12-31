@@ -1,0 +1,41 @@
+/* Общие правила Путеискателя поверх темы оформления: крупнее для пальца, подсветка изменённого. */
+
+/* Отступы от системных полос (часы сверху, кнопки снизу). Если Android уже поставил окно между полосами,
+   свой отступ не нужен — иначе он получается двойным (lib/insets.ts ставит класс framed). */
+:root {
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --line-strong: #24302a;
+}
+
+:root.framed {
+  --safe-top: 0px;
+  --safe-bottom: 0px;
+}
+
+html,
+body {
+  font-size: 16px;
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  touch-action: manipulation;
+}
+
+/* Место листа, которое изменил Ведущий, на секунду вспыхивает золотом (ui.svelte.ts → flash). */
+.flash {
+  animation: lodge-flash 1.6s ease-out;
+}
+
+@keyframes lodge-flash {
+  0% {
+    background-color: rgba(230, 201, 136, 0.45);
+    box-shadow: 0 0 0 2px rgba(230, 201, 136, 0.6);
+  }
+  100% {
+    background-color: transparent;
+    box-shadow: 0 0 0 2px transparent;
+  }
+}

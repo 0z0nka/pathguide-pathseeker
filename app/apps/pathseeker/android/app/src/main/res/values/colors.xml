@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Фон приложения: тот же цвет, что и в теме экранов (packages/ui/src/theme.css, переменная bg). -->
+    <color name="lodge_bg">#0D1310</color>
+</resources>

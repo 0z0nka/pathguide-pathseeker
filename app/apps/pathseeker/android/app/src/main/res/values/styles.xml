@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base application theme. -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+    </style>
+
+    <!-- Тема рабочего экрана. Тёмный фон окна и системных полос: без этого на телефонах со светлой
+         темой системы полоса с часами и полоса с кнопками получались белыми. -->
+    <style name="AppTheme.NoActionBar" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <item name="android:background">@null</item>
+        <item name="android:windowBackground">@color/lodge_bg</item>
+        <item name="android:statusBarColor">@color/lodge_bg</item>
+        <item name="android:navigationBarColor">@color/lodge_bg</item>
+    </style>
+
+    <!-- Заставка при запуске: тёмный фон вместо белой картинки по умолчанию. -->
+    <style name="AppTheme.NoActionBarLaunch" parent="Theme.SplashScreen">
+        <item name="android:background">@color/lodge_bg</item>
+        <item name="windowSplashScreenBackground">@color/lodge_bg</item>
+    </style>
+</resources>

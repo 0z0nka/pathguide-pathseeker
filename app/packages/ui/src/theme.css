@@ -1,0 +1,153 @@
+/*
+ * Тема оформления «A в цветах B»: глубокий лесной тёмный фон, тонкие разделители,
+ * мягкое золото акцентов и светлый пергаментный текст. Единый системный шрифт без засечек.
+ * Одна на Ложу и Путеискатель. Шрифты только системные: приложение работает без интернета.
+ */
+:root {
+  /* фон */
+  --bg: #0e1411;
+  --bg-raised: #121a16;
+  --bg-panel: #17211c;
+  --bg-inset: #0a0f0c;
+  --chip: #1f2a24;
+  --line: #1e2823;
+  --line-strong: #26332c;
+  --edge: #3a4a40;
+
+  /* текст */
+  --text: #ece6d6;
+  --text-soft: #c4bfae;
+  --text-dim: #a8a393;
+  --text-faint: #8c887b;
+
+  /* акценты */
+  --gold: #d1b066;
+  --gold-bright: #e3c987;
+  --gold-dim: #8a7642;
+  --green: #227e4e;
+  --green-bright: #2e8b57;
+  --green-deep: #154d30;
+  --green-dark: #0f3823;
+  --green-shade: #0f3a24;
+
+  /* смысловые цвета */
+  --hp-good: #4f9e6c;
+  --good: #7ccf8e;
+  --crit: #3be8b0;
+  --bad: #e07a6a;
+  --warn: #e0a96c;
+  --info: #6f9cc4;
+  --dot-off: #5c6b61;
+  --rarity-uncommon: #e89b48;
+  --rarity-rare: #6fa3ff;
+  --rarity-unique: #c485f2;
+
+  --radius: 8px;
+  --gap: 12px;
+
+  --font-body: "Segoe UI", Roboto, "Noto Sans", system-ui, sans-serif;
+  --font-head: var(--font-body);
+  --font-mono: Consolas, "Roboto Mono", monospace;
+
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-head);
+  font-weight: 600;
+  color: var(--gold-bright);
+  margin: 0;
+  letter-spacing: 0.01em;
+}
+
+button {
+  font: inherit;
+  color: var(--text);
+  background: var(--bg-panel);
+  border: 1px solid var(--edge);
+  border-radius: var(--radius);
+  padding: 7px 13px;
+  cursor: pointer;
+  transition: border-color 0.12s ease, background-color 0.12s ease, color 0.12s ease;
+}
+
+button:hover:not(:disabled) {
+  border-color: var(--gold-dim);
+}
+
+button:active:not(:disabled) {
+  background: var(--bg-inset);
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+button.primary {
+  background: var(--green-deep);
+  border-color: var(--green);
+  color: var(--gold-bright);
+}
+
+button.primary:hover:not(:disabled) {
+  border-color: var(--gold);
+}
+
+input,
+select,
+textarea {
+  font: inherit;
+  color: var(--text);
+  background: var(--bg-inset);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  padding: 7px 10px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--gold);
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Всплывающая подсказка (см. tooltip.ts): тёмная с золотой рамкой, как окна программы. */
+.lodge-tip {
+  position: fixed;
+  z-index: 1000;
+  display: none;
+  max-width: min(420px, calc(100vw - 16px));
+  padding: 8px 12px;
+  background: var(--bg-inset);
+  color: var(--text);
+  border: 1px solid var(--gold);
+  border-radius: var(--radius);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.7);
+  font-size: 13px;
+  line-height: 1.4;
+  white-space: pre-line;
+  pointer-events: none;
+}

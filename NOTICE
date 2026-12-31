@@ -1,0 +1,89 @@
+Pathguide's Lodge & Pathseeker (Ложа Путеводителя и Путеискатель)
+Copyright 2026 0z0nka
+
+Project page: https://github.com/0z0nka/pathguide-pathseeker
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+==============================================================================
+Paizo Community Use Policy Notice
+==============================================================================
+
+This project uses trademarks and/or copyrights owned by Paizo Inc., used under
+Paizo's Community Use Policy (paizo.com/licenses/communityuse). We are expressly
+prohibited from charging you to use or access this content. This project is not
+published, endorsed, or specifically approved by Paizo. For more information
+about Paizo Inc. and Paizo products, visit paizo.com.
+
+Проект использует товарные знаки и материалы, принадлежащие компании Paizo
+Inc., на условиях политики использования материалов сообщества Paizo. Взимать
+плату за использование или доступ к этим материалам строго запрещено. Проект
+не опубликован, не одобрен и не утверждён компанией Paizo. Подробнее о
+компании Paizo и её продуктах — на сайте paizo.com.
+
+==============================================================================
+ORC License Notice (Remaster Rules & Content)
+==============================================================================
+
+This product is licensed under the ORC License located at the Library of
+Congress at TX 9-307-067 and available online at various locations. All
+warranties are disclaimed as set forth therein.
+ORC notice and book attributions: LICENSES/ORC-LICENSE.md
+
+==============================================================================
+Open Game License v1.0a Notice (Legacy Rules & Content)
+==============================================================================
+
+Open Game License v 1.0 Copyright 2000, Wizards of the Coast, Inc.
+Full text and Section 15 attributions: LICENSES/OGL-1.0a.md
+
+==============================================================================
+Upstream Rules Engine, Russian Translation & Community Modules
+==============================================================================
+
+- Pathfinder Second Edition system for Foundry VTT (The PF2e System Developers)
+  Rules engine compiled without Foundry UI, templates, or commercial artwork.
+  License: Apache License 2.0 (code), ORC & OGL 1.0a (rules content).
+- Russian Translation for Pathfinder 2e (pf2e-ru, Doctor and translation team)
+  License: Paizo Community Use Policy & OGL 1.0a.
+- PF2e Companion Compendia (Tikael) — Apache License 2.0, ORC & OGL 1.0a.
+- PF2e Specific Familiars (Sasane) — ORC & OGL 1.0a (rules data only; no code
+  or images from that module are included).
+- PF2e Item Activations (chasarooniZ) — MIT License.
+- PF2e Animist (reyzor1991) — MIT License.
+- PF2e Exploit Vulnerability (MySurvive) — MIT License.
+- PF2e Summons Assistant (chasarooniZ) — MIT License.
+- PF2e Workbench (Jonas Karlsson / xdy) — Apache License 2.0 (code), ORC/OGL (data entries per OpenGameLicense.md v7.7.5).
+
+Full module details and license texts: LICENSES/COMMUNITY-MODULES.md
+
+==============================================================================
+Fonts, Action Glyphs & Original Icons
+==============================================================================
+
+- DejaVu fonts (DejaVuSansCondensed, DejaVuSerif-BoldItalic): Bitstream Vera /
+  Arev / DejaVu Fonts License (see LICENSES/FONT-DEJAVU-LICENSE.txt).
+- Lora font (Lora-Bold): SIL Open Font License 1.1
+  (see LICENSES/FONT-LORA-OFL-1.1.txt).
+- Pathfinder 2e action glyphs font (1, 2, 3 actions, reaction, free action):
+  font file created by baughberick (redistributed via Foundry VTT PF2e); underlying
+  action symbols are used under Paizo's Community Use Policy
+  (see LICENSES/PAIZO-COMMUNITY-USE-POLICY.md).
+- Application shortcut icons for Pathguide's Lodge and Pathseeker: original
+  artwork by 0z0nka (Copyright 2026 0z0nka).
+- Commercial artwork from Foundry VTT PF2e (Rexard icons, PulsarX Studio
+  iconic portraits) is NOT included in this release.
+
+==============================================================================
+Third-Party Open-Source Software Components
+==============================================================================
+
+Included key components:
+- Svelte 5.57.3 (MIT License) — UI framework for Lodge and Pathseeker.
+- SQLCipher Community Edition (BSD License, Copyright (c) 2025, ZETETIC LLC) —
+  bundled in the Android APK via @capacitor-community/sqlite.
+
+See LICENSES/THIRD-PARTY-LICENSES.txt for the full list and license texts of
+runtime open-source packages bundled with this software (also accessible inside
+both applications under "О программе и лицензии").
+When packaged with Electron on Windows, Chromium's third-party notices are
+distributed alongside the runtime as LICENSES.chromium.html.
